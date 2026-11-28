@@ -1,0 +1,14 @@
+streamlit>=1.50
+plotly
+pandas
+numpy
+joblib
+openpyxl
+matplotlib
+seaborn
+# IMPORTANT: the next three must match the versions used in Colab when you trained
+# the model (run: pip list | grep -iE "scikit-learn|imbalanced|xgboost"), e.g.
+# scikit-learn==1.6.1
+scikit-learn
+imbalanced-learn
+xgboost
